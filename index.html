@@ -18,6 +18,9 @@ h1 { font-size: 2.3rem; line-height: 1.1; margin: 0 0 .6rem; }
 .venue { color: var(--muted); margin: 0 0 1.5rem; }
 nav ul { list-style: none; margin: 0; padding: .6rem 0; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
 h2 { font-size: 1.3rem; margin: 2.25rem 0 .5rem; }
+.dates { border-collapse: collapse; width: 100%; margin: 0 0 .65rem; }
+.dates th, .dates td { padding: .5rem .65rem .5rem 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+.dates tbody th { font-weight: normal; }
 p { margin: 0 0 1rem; }
 a { color: var(--link); text-underline-offset: .15em; }
 .tba { color: var(--muted); }
@@ -39,6 +42,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-r
 <ul>
   <li><a href="#about">About</a></li>
   <li><a href="#cfp">Call for papers</a></li>
+  <li><a href="#dates">Important dates</a></li>
   <li><a href="#speakers">Speakers</a></li>
   <li><a href="#organizers">Organizers</a></li>
   <li><a href="#contact">Contact</a></li>
@@ -48,7 +52,34 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-r
 <h2 id="about">About the workshop</h2>
 <p>Language models are now part of everyday life around the world. LaMoS focuses on these real-world effects, in areas such as work, education, culture and the environment, and on how to measure them.</p>
 <h2 id="cfp">Call for papers</h2>
-<p class="tba">Topics, submission details and important dates will be posted here soon.</p>
+<p>We welcome empirical and simulation-based studies that help us understand and measure the real-world impact of language models (LMs). Topics of interest include, but are not limited to, the following.</p>
+<ul>
+  <li>How LM use changes work, education, research, and healthcare</li>
+  <li>How LM-generated content shapes culture, public opinion, and information flow</li>
+  <li>Social and environmental costs and benefits of LM adoption, including effects on non-users</li>
+  <li>Methods, datasets, and audits to track LM use, quantify LM-generated content, and estimate causal effects</li>
+</ul>
+<h3>Submissions</h3>
+<p>We accept <strong>long papers</strong> (up to 8 pages) and <strong>short papers</strong> (up to 4 pages) through both direct submission and ACL Rolling Review (ARR) commitment. For either length, authors may choose <strong>archival</strong> publication in the workshop proceedings or <strong>non-archival</strong> presentation at the workshop.</p>
+<ul>
+  <li><strong>Direct submission.</strong> <a href="https://openreview.net/group?id=coling-iccl.org/COLING/2027/Workshop/LaMoS">Submit to LaMoS on OpenReview</a>.</li>
+  <li><strong>ARR commitment.</strong> Authors may commit papers already reviewed by ARR. We will post the LaMoS commitment link here when we announce the deadline.</li>
+</ul>
+<p>All submissions must use the official ACL paper template. Use the <a href="https://www.overleaf.com/latex/templates/association-for-computational-linguistics-acl-conference/jvxskxpnznfj">Overleaf template recommended by ARR</a> or download the <a href="https://github.com/acl-org/acl-style-files">LaTeX style files</a>.</p>
+<h3 id="dates">Important dates</h3>
+<table class="dates" aria-labelledby="dates">
+  <thead>
+    <tr><th scope="col">Event</th><th scope="col">Date</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Direct submission deadline</th><td><strong><time datetime="2027-01-15">January 15, 2027</time></strong></td></tr>
+    <tr><th scope="row">ARR commitment deadline</th><td>TBA</td></tr>
+    <tr><th scope="row">Notification of acceptance</th><td>TBA</td></tr>
+    <tr><th scope="row">Camera-ready deadline for archival papers</th><td><time datetime="2027-03-09">March 9, 2027</time></td></tr>
+    <tr><th scope="row">Workshop date</th><td>May 13 or 14, 2027 (exact date TBA)</td></tr>
+  </tbody>
+</table>
+<p>Submission deadlines are at 11:59 p.m. Anywhere on Earth (AoE, UTC−12).</p>
 <h2 id="speakers">Invited speakers</h2>
 <p class="tba">To be announced.</p>
 <h2 id="organizers">Organizers</h2>
